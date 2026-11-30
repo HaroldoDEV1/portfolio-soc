@@ -1,5 +1,5 @@
 # Projetos
 
-| # | Projeto | Contexto | Pasta |
-|---|---------|----------|-------|
-| 01 | Identificação de medicamentos por IA | Projeto Acadêmico (Bento Quirino) | [01-identificacao-medicamentos](01-identificacao-medicamentos/) |
+| Projeto | Curso/UC | Pasta |
+|---------|----------|-------|
+| [Nome] | Senac — UC1-2 | [nome-do-projeto/](nome-do-projeto/) |
