@@ -1,5 +1,5 @@
 # Projetos
 
-| # | Projeto | Origem | Pasta |
-|---|---------|--------|-------|
-| 01 | [Nome do projeto] | Senac | [01-nome-do-projeto/](01-nome-do-projeto/) |
+| # | Projeto | Contexto | Pasta |
+|---|---------|----------|-------|
+| 01 | Identificação de medicamentos por IA | Projeto Acadêmico (Bento Quirino) | [01-identificacao-medicamentos](01-identificacao-medicamentos/) |
