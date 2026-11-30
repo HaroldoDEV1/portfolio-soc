@@ -1,7 +1,12 @@
-# Semana [Número] — [Período, ex: 10 a 16/11]
+# Semana [1] — [Período, 30/11/26 a 05/12/26]
 
-**Curso/Fonte:** Cisco Networking Academy — Networking Basics
-**Módulos cobertos:** (ex: 1 a 4 — Introdução a redes, cabos e conectores)
+**Curso/Fonte:** Cisco Networking Academy — Networking Basics\
+**Módulos cobertos:
+- Comunicação em um Mundo Conectado 
+- Componentes e tipos e conexões de rede 
+- Rede sem fio e móveis
+- Construindo uma rede doméstica 
+** 
 
 ## O que eu aprendi
 (resumo com suas próprias palavras, juntando os módulos da semana — não
