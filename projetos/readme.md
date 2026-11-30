@@ -1,5 +1,5 @@
-# Estudos — Fase 1
+# Projetos
 
-| Semana | Tópicos cobertos | Arquivo |
-|--------|-------------------|---------|
-| 1 | Introdução a redes, cabos e conectores (módulos 1-4) | [semana-01.md](semana-01.md) |
+| # | Projeto | Origem | Pasta |
+|---|---------|--------|-------|
+| 01 | [Nome do projeto] | Senac | [01-nome-do-projeto/](01-nome-do-projeto/) |
