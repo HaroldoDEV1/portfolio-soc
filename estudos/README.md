@@ -1,5 +1,5 @@
 # Estudos — Fase 1
 
-| # | Tópico | Arquivo |
-|---|--------|---------|
-| 01 | Introdução a redes | [01-introducao-redes.md](01-introducao-redes.md) |
+| Semana | Tópicos cobertos | Arquivo |
+|--------|-------------------|---------|
+| 1 | Introdução a redes, cabos e conectores (módulos 1-4) | [semana-01.md](semana-01.md) |
