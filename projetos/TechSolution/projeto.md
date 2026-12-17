@@ -1,4 +1,4 @@
-# Projeto — [TechSOlution]
+# Projeto — [TechSolution]
 
 **Curso:** Técnico em Informática — Senac Campinas <br>
 **Data:** 26/03/2026 <br>
