@@ -56,7 +56,6 @@ Minha contribuição no projeto foi nas áreas:
 * **Foco no problema real:** Manter a assertividade na hora de direcionar a solução para as dores e necessidades do público-alvo.
 
 ## Resultado
-## Avaliação da Banca
 * **Status:** Deferido (aprovado)
 * **Observação:** A instituição adota o modelo de avaliação por *deferido / indeferido*, sem atribuição de nota numérica.
 * **Retorno:** O projeto foi muito bem recebido pelos professores e jurados, com elogios à clareza da documentação, à organização do trabalho e à qualidade da apresentação.
