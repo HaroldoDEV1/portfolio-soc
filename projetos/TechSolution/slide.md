@@ -1,1 +1,2 @@
-<h2> Devido a falhas de renderização e distorções de imagem no meio do PDF durante a importação, o material está disponível para visualização completa no [Canva](https://canva.link/i11kjcjd2g3064g). <h2/>
+> [!NOTE]
+> **Acesso à apresentação completa:** Durante a importação do arquivo em PDF, ocorreram falhas de renderização e distorção de imagens em parte do documento. Para preservar a fidelidade visual e garantir uma leitura sem erros, a versão completa pode ser acessada diretamente pelo link do [Canva](https://canva.link/i11kjcjd2g3064g).
