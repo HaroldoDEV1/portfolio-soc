@@ -1,0 +1,1 @@
+<h2> Devido a falhas de renderização e distorções de imagem no meio do PDF durante a importação, o material está disponível para visualização completa no [Canva](https://canva.link/i11kjcjd2g3064g). <h2/>
