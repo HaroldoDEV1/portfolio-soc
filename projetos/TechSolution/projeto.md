@@ -30,12 +30,17 @@ Minha contribuição no projeto foi nas áreas:
 - Precificação de serviços
 - Pesquisas de dados e estatísticas
 
-## Tecnologias e ferramentas usadas
-* ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) — Pesquisa e apoio analítico
-* ![Perplexity](https://img.shields.io/badge/Perplexity-20808D?style=for-the-badge&logo=perplexity&logoColor=white) — Pesquisa e investigação de fontes
-* ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) — Criação de slides e apresentações
-* ![Google Docs](https://img.shields.io/badge/Google%20Docs-4285F4?style=for-the-badge&logo=googledocs&logoColor=white) — Documentação do projeto
-* ![Microsoft Teams](https://img.shields.io/badge/Microsoft%20Teams-6264A7?style=for-the-badge&logo=microsoftteams&logoColor=white) — Comunicação e organização da equipe
+## Tecnologias e Ferramentas Utilizadas
+
+| Ferramenta | Finalidade no Projeto |
+| :--- | :--- |
+| ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) | Pesquisa e apoio analítico |
+| ![Perplexity](https://img.shields.io/badge/Perplexity-20808D?style=for-the-badge&logo=perplexity&logoColor=white) | Pesquisa e investigação de fontes |
+| ![Microsoft Visio](https://img.shields.io/badge/Microsoft%20Visio-3955A3?style=for-the-badge&logo=microsoftvisio&logoColor=white) | Criação de diagramas, fluxogramas e modelagem visual |
+| ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) | Criação de slides e apresentações |
+| ![Google Docs](https://img.shields.io/badge/Google%20Docs-4285F4?style=for-the-badge&logo=googledocs&logoColor=white) | Documentação do projeto |
+| ![Microsoft Teams](https://img.shields.io/badge/Microsoft%20Teams-6264A7?style=for-the-badge&logo=microsoftteams&logoColor=white) | Comunicação e organização da equipe |
+
 
 ## Materiais
 - Proposta: [proposta.pdf](proposta.pdf)
@@ -45,7 +50,14 @@ Minha contribuição no projeto foi nas áreas:
 - Diagramas: [Diagramas e estruturas](diagramas/)
 
 ## O que eu aprendi
-(honesto: o que foi novo, onde travou, o que faria diferente hoje)
+
+* **Trabalho em equipe e comunicação:** Como dividir tarefas de forma clara no grupo e manter uma boa comunicação para que o projeto avançasse sem gargalos.
+* **Pesquisa e validação de fontes:** Buscar referências confiáveis e analisar possíveis concorrentes para embasar as decisões em dados concretos.
+* **Foco no problema real:** Manter a assertividade na hora de direcionar a solução para as dores e necessidades do público-alvo.
 
 ## Resultado
-(nota, feedback do instrutor, ou "entregue" se não houver avaliação formal)
+## Avaliação da Banca
+* **Status:** Deferido (aprovado)
+* **Observação:** A instituição adota o modelo de avaliação por *deferido / indeferido*, sem atribuição de nota numérica.
+* **Retorno:** O projeto foi muito bem recebido pelos professores e jurados, com elogios à clareza da documentação, à organização do trabalho e à qualidade da apresentação.
+
