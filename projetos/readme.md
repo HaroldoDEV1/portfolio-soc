@@ -2,4 +2,4 @@
 
 | Projeto | Curso/UC | Pasta |
 |---------|----------|-------|
-| TechSolution | Senac — UC1-4 | [nome-do-projeto/](TechSolution/) |
+| TechSolution | Senac — UC1-4 | [TechSolution/](TechSolution/) |
