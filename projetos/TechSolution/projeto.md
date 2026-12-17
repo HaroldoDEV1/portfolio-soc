@@ -1,9 +1,9 @@
-# Projeto — [Nome do projeto]
+# Projeto — [TechSOlution]
 
 **Curso:** Técnico em Informática — Senac Campinas
-**UC(s) relacionada(s):** (ex: UC1, UC2 — ou "Projeto Integrador", se for o caso)
-**Data:** 
-**Tipo:** Individual / Em grupo
+**UC(s) relacionada(s):** UC1 (Montagem), UC2 (Instalação Hardware e software), UC 3 (Manutenção))
+**Data:*26/03/2026* 
+**Tipo:** Em grupo
 
 ## Proposta
 (resumo curto do que o projeto pedia — não precisa copiar o enunciado
