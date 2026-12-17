@@ -61,12 +61,6 @@ Minha contribuição no projeto foi nas áreas:
 | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white) | Diagnóstico e `gpupdate` / `gpresult` |
 | ![Perplexity](https://img.shields.io/badge/Perplexity-20808D?style=for-the-badge&logo=perplexity&logoColor=white) | Pesquisa em documentação oficial e apoio na configuração |
 
-## Materiais
-- Relatório técnico: [relatorio.pdf](relatorio.pdf)
-- Slides / roteiro da apresentação: [apresentacao.pdf](apresentacao.pdf)
-- Evidências (prints e relatórios `gpresult`): [evidencias/](evidencias/)
-- Diagramas e topologia: [diagramas/](diagramas/)
-
 ## O que eu aprendi
 
 * **Administração centralizada:** Como o Active Directory e as GPOs permitem aplicar regras a vários usuários e computadores sem configurar cada máquina.
