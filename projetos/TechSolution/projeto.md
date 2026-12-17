@@ -1,7 +1,10 @@
 # Projeto — [TechSOlution]
 
 **Curso:** Técnico em Informática — Senac Campinas
-**UC(s) relacionada(s):* UC1 (Montagem), UC2 (Instalação Hardware e software), UC 3 (Manutenção)*
+**UC(s) relacionada(s):**
+- UC1 (Montagem), 
+- UC2 (Instalação Hardware e software), 
+- UC 3 (Manutenção)
 **Data:*26/03/2026* 
 **Tipo:** Em grupo
 
