@@ -41,6 +41,7 @@ Minha contribuição no projeto foi nas áreas:
 - Proposta: [proposta.pdf](proposta.pdf)
 - Slides: [slides.pdf](slides.pdf)
 - Documentação: [documentacao.pdf](documentacao.pdf)
+- Contratos: [Pasta de contratos/OS](contratos/)
 
 ## O que eu aprendi
 (honesto: o que foi novo, onde travou, o que faria diferente hoje)
